@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "base-app",
-    "slug": "base-app",
+    "name": "frasear-app",
+    "slug": "frasear-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -14,7 +14,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.leotolotti.frasear-app"
     },
     "android": {
       "adaptiveIcon": {
@@ -29,7 +30,15 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-xxxxxxxx~yyyyyyyy",
+          "iosAppId": "ca-app-pub-7538421350494703~4080528384"
+        }
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true
