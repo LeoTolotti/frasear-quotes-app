@@ -58,7 +58,7 @@
     "jest-expo": "~53.0.6",
     "prettier": "^3.10.3",
     "react-test-renderer": "19.0.0",
-    "typescript": "~5.8.3"
+    "typescript": "~7.0.2"
   },
   "private": true
 }
