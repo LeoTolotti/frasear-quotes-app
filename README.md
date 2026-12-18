@@ -58,6 +58,28 @@ npm run lint      # ESLint (Expo config)
 npm run typecheck
 ```
 
+## 🧠 Technical decisions
+
+- **Gestures and animations on the UI thread** with Reanimated and Gesture Handler, so swiping stays smooth.
+- **Sharing as an image** by capturing the card with react-native-view-shot and handing the PNG to the system share sheet, with plain text as a fallback.
+- **Favorites in AsyncStorage** behind a small hook (`useFavorites`), with defensive parsing in case the stored data is corrupted.
+- **Random looks without repeats**: a tested helper picks a new gradient that is never the same as the previous one.
+
+## ⚠️ Known limitations
+
+- **Quotes are bundled in a JSON file**: 3 themes, about 100 quotes each, Portuguese only.
+- **Favorites stay on the device**: no account or sync.
+- **Gestures and image sharing are not covered by tests**; they need a device or an E2E tool such as Maestro.
+
+## 🔮 Roadmap
+
+- Load quotes from an API with more themes and languages
+- E2E tests for swipe and share
+
+## 📄 License
+
+MIT. See [LICENSE](LICENSE).
+
 ---
 
 Built by [Leonardo Tolotti](https://www.linkedin.com/in/leonardotolotti).
