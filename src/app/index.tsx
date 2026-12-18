@@ -1,9 +1,7 @@
-import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { router } from 'expo-router';
 import Button from '@/components/Button';
 import quotes from '@/data/quotes.json';
-import { ModalAd } from '@/components/ModalAd';
 
 export default function Index() {
   const categorias = Object.keys(quotes); // ['motivacional', 'amor', 'felicidade']
@@ -20,7 +18,10 @@ export default function Index() {
           onPress={() => router.push(`/quotes/${categoria}`)}
         />
       ))}
-      {/* <ModalAd /> */}
+      <Button
+        title="Favoritos"
+        onPress={() => router.push('/quotes/favoritos')}
+      />
     </View>
   );
 }
