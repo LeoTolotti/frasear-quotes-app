@@ -47,7 +47,7 @@
     "react-native-web": "~0.20.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.20",
     "@testing-library/react-native": "^13.3.3",
     "@types/jest": "^29.5.14",
     "@types/react": "~19.0.10",
@@ -58,7 +58,7 @@
     "jest-expo": "~53.0.6",
     "prettier": "^3.10.3",
     "react-test-renderer": "19.0.0",
-    "typescript": "~5.8.3"
+    "typescript": "~5.9.3"
   },
   "private": true,
   "license": "MIT"
