@@ -1,6 +1,4 @@
-import { router } from 'expo-router';
 import {
-  View,
   Text,
   StyleSheet,
   TouchableOpacity,
